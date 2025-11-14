@@ -3,105 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mes Textes</title>
+    <title>Philosophie – Accueil</title>
     <style>
         body {
             margin: 0;
-            font-family: "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.6;
+            font-family: "Georgia", serif;
+            background: #f7f7f7;
             color: #222;
-            background: #f9f9f9;
         }
 
         header {
-            background: white;
-            border-bottom: 1px solid #e5e5e5;
-            padding: 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-weight: 300;
-            font-size: 2rem;
+            background: #ffffff;
+            border-bottom: 1px solid #ddd;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
         }
 
         nav {
-            margin-top: 10px;
+            display: flex;
+            gap: 25px;
         }
 
         nav a {
-            color: #555;
             text-decoration: none;
-            margin: 0 10px;
-            font-size: 0.95rem;
+            color: #333;
+            font-size: 1.1em;
+            padding-bottom: 5px;
         }
 
         nav a:hover {
-            color: black;
+            border-bottom: 2px solid #333;
         }
 
         .container {
-            max-width: 750px;
-            margin: 40px auto;
+            max-width: 900px;
+            margin: 50px auto;
             padding: 0 20px;
         }
 
-        .texte-liste article {
-            background: white;
-            padding: 20px;
-            border-radius: 6px;
-            margin-bottom: 20px;
-            border: 1px solid #e3e3e3;
+        h1 {
+            font-weight: normal;
+            letter-spacing: 1px;
+            font-size: 2.2em;
         }
 
-        .texte-liste h2 {
-            margin-top: 0;
-            font-weight: 400;
+        p {
+            line-height: 1.7;
+            font-size: 1.1em;
         }
 
         footer {
+            margin-top: 80px;
+            padding: 20px;
             text-align: center;
-            margin: 40px 0;
+            font-size: 0.9em;
             color: #777;
-            font-size: 0.85rem;
         }
     </style>
 </head>
 <body>
 
-<header>
-    <h1>Mes Textes</h1>
-    <nav>
-        <a href="index.html">Accueil</a>
-        <!-- Tu pourras ajouter d'autres liens ici -->
-    </nav>
-</header>
+    <header>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#quisuisje">Qui suis-je ?</a>
+            <a href="#monprojet">Mon projet</a>
+            <a href="#articles">Articles</a>
+        </nav>
+    </header>
 
-<div class="container">
-    <section class="texte-liste">
-        <article>
-            <h2>Titre d’un texte</h2>
+    <div class="container">
+
+        <section id="accueil">
+            <h1>Bienvenue</h1>
             <p>
-                Ceci est un exemple de texte. Tu peux remplacer ce contenu par tes propres publications
-                ou ajouter des liens vers d'autres pages de ton site.
+                Ce site est dédié à la philosophie, à la réflexion, à l’exploration des idées,
+                et à la recherche du sens. Vous y trouverez des textes courts ou longs,
+                des fragments, des essais et des méditations.
             </p>
-            <a href="#">Lire la suite</a>
-        </article>
+        </section>
 
-        <article>
-            <h2>Un autre texte</h2>
+        <section id="quisuisje">
+            <h1>Qui suis-je ?</h1>
             <p>
-                Exemple d’entrée supplémentaire dans la liste des textes.
+                Présente ici quelques lignes sur ton parcours, ta sensibilité philosophique,
+                tes inspirations ou ton travail. Ce texte reste entièrement personnalisable.
             </p>
-            <a href="#">Lire la suite</a>
-        </article>
-    </section>
-</div>
+        </section>
 
-<footer>
-    © 2025 — Mon site de textes
-</footer>
+        <section id="monprojet">
+            <h1>Mon projet</h1>
+            <p>
+                Explique le but de ce site : partager des réflexions, rendre la philosophie accessible,
+                diffuser des articles personnels, ou offrir un espace de pensée libre.
+            </p>
+        </section>
 
-</body>
-</html>
+        <section id="articles">
+            <h1>Articles</h1>
+            <p>
+                Tu pourras placer ici une l
